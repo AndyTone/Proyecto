@@ -1,0 +1,770 @@
+/* ======================================
+   RESET
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#87CEEB;
+
+    font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+    min-height:100vh;
+}
+
+/* ======================================
+   HEADER
+====================================== */
+
+header{
+
+    background:#222;
+
+    color:white;
+
+    padding:15px;
+
+    text-align:center;
+
+    box-shadow:
+    0 4px 10px rgba(0,0,0,.3);
+}
+
+header h1{
+
+    letter-spacing:3px;
+
+    margin-bottom:10px;
+}
+
+#topBar{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.topInfo{
+
+    background:#444;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    min-width:120px;
+}
+
+/* ======================================
+   ESTADÍSTICAS
+====================================== */
+
+#statsSection{
+
+    width:95%;
+
+    margin:20px auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+}
+
+.stat{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 2px 6px rgba(0,0,0,.2);
+}
+
+.stat label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+}
+
+.bar{
+
+    width:100%;
+
+    height:20px;
+
+    background:#ddd;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    margin-bottom:5px;
+}
+
+.fill{
+
+    width:100%;
+
+    height:100%;
+
+    background:#4CAF50;
+
+    transition:.3s;
+}
+
+/* ======================================
+   ÁREA PRINCIPAL
+====================================== */
+
+#gameArea{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+#room{
+
+    width:1000px;
+
+    max-width:95%;
+
+    height:600px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    border:6px solid white;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,.3);
+}
+
+/* ======================================
+   FONDO HABITACIÓN
+====================================== */
+
+#roomBackground{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+    #9cdcff,
+    #6ab8ff
+    );
+}
+
+#roomDecor{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+}
+
+/* ======================================
+   NOOBY
+====================================== */
+
+#nooby{
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:70px;
+
+    transform:
+    translateX(-50%);
+
+    width:250px;
+
+    height:320px;
+
+    z-index:10;
+}
+
+/* ======================================
+   CUERPO
+====================================== */
+
+#body{
+
+    width:220px;
+
+    height:220px;
+
+    background:
+    radial-gradient(
+    circle at top,
+    #FFD966,
+    #E3AA29
+    );
+
+    border-radius:50%;
+
+    position:absolute;
+
+    left:15px;
+
+    top:20px;
+
+    border:
+    4px solid #C28C15;
+
+    animation:
+    idleBounce
+    2s infinite ease-in-out;
+}
+
+@keyframes idleBounce{
+
+    0%{
+
+        transform:
+        translateY(0px);
+
+    }
+
+    50%{
+
+        transform:
+        translateY(-6px);
+
+    }
+
+    100%{
+
+        transform:
+        translateY(0px);
+
+    }
+}
+
+/* ======================================
+   CARA
+====================================== */
+
+#face{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+}
+
+/* OJOS */
+
+.eye{
+
+    width:26px;
+
+    height:36px;
+
+    background:white;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:70px;
+
+    border:2px solid black;
+}
+
+.eye::after{
+
+    content:"";
+
+    width:10px;
+
+    height:10px;
+
+    background:black;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    left:7px;
+
+    top:10px;
+}
+
+.leftEye{
+
+    left:55px;
+}
+
+.rightEye{
+
+    right:55px;
+}
+
+/* BOCA */
+
+#mouth{
+
+    width:60px;
+
+    height:30px;
+
+    border-bottom:
+    4px solid black;
+
+    position:absolute;
+
+    left:80px;
+
+    top:140px;
+
+    border-radius:50%;
+}
+
+/* ======================================
+   BRAZOS
+====================================== */
+
+#leftArm,
+#rightArm{
+
+    width:70px;
+
+    height:18px;
+
+    background:#E3AA29;
+
+    position:absolute;
+
+    top:130px;
+
+    border-radius:20px;
+}
+
+#leftArm{
+
+    left:-20px;
+
+    transform:
+    rotate(-25deg);
+}
+
+#rightArm{
+
+    right:-20px;
+
+    transform:
+    rotate(25deg);
+}
+
+/* ======================================
+   PIERNAS
+====================================== */
+
+#leftLeg,
+#rightLeg{
+
+    width:20px;
+
+    height:70px;
+
+    background:#E3AA29;
+
+    position:absolute;
+
+    bottom:0;
+
+    border-radius:20px;
+}
+
+#leftLeg{
+
+    left:80px;
+}
+
+#rightLeg{
+
+    right:80px;
+}
+
+/* ======================================
+   SOMBREROS
+====================================== */
+
+#hatLayer{
+
+    position:absolute;
+
+    width:100%;
+
+    height:120px;
+
+    top:-40px;
+
+    pointer-events:none;
+
+    z-index:20;
+}
+
+/* ======================================
+   TRAJES
+====================================== */
+
+#suitLayer{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+}
+
+/* ======================================
+   PANEL DE ACCIÓN
+====================================== */
+
+#actionPanel{
+
+    position:absolute;
+
+    top:20px;
+
+    left:50%;
+
+    transform:
+    translateX(-50%);
+
+    width:350px;
+
+    background:
+    rgba(0,0,0,.75);
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    display:none;
+}
+
+#actionTitle{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+    font-weight:bold;
+}
+
+#actionBar{
+
+    height:22px;
+
+    background:#444;
+
+    border-radius:12px;
+
+    overflow:hidden;
+}
+
+#actionFill{
+
+    width:0%;
+
+    height:100%;
+
+    background:#4CAF50;
+}
+
+/* ======================================
+   MENSAJES
+====================================== */
+
+#messageArea{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+#messageText{
+
+    font-size:22px;
+
+    font-weight:bold;
+}
+
+/* ======================================
+   BOTONES HABITACIONES
+====================================== */
+
+#roomSelector{
+
+    width:95%;
+
+    margin:20px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+}
+
+#roomSelector button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:#3F51B5;
+
+    color:white;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+#roomSelector button:hover{
+
+    transform:scale(1.05);
+}
+
+/* ======================================
+   CONTENIDO HABITACIÓN
+====================================== */
+
+#roomContent{
+
+    width:95%;
+
+    margin:auto;
+
+    background:white;
+
+    min-height:200px;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:
+    0 2px 6px rgba(0,0,0,.2);
+}
+
+/* ======================================
+   ALMACÉN
+====================================== */
+
+#storagePanel{
+
+    width:95%;
+
+    margin:20px auto;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+}
+
+#storageItems{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:15px;
+}
+
+/* ======================================
+   INVENTARIO
+====================================== */
+
+#inventoryPanel{
+
+    width:95%;
+
+    margin:20px auto;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+}
+
+#inventoryItems{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:15px;
+}
+
+/* ======================================
+   TARJETAS
+====================================== */
+
+.itemCard{
+
+    background:#f2f2f2;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    text-align:center;
+}
+
+.itemCard button{
+
+    margin-top:10px;
+
+    padding:8px 15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#4CAF50;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+/* ======================================
+   MINIJUEGOS
+====================================== */
+
+#miniGameContainer{
+
+    display:none;
+
+    position:fixed;
+
+    left:50%;
+
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:900px;
+
+    max-width:95%;
+
+    height:650px;
+
+    background:white;
+
+    border-radius:20px;
+
+    z-index:9999;
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,.5);
+}
+
+#miniGameHeader{
+
+    background:#222;
+
+    color:white;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-radius:
+    20px 20px 0 0;
+}
+
+#miniGameHeader button{
+
+    padding:10px;
+
+    cursor:pointer;
+}
+
+#miniGameContent{
+
+    height:
+    calc(100% - 70px);
+
+    overflow:auto;
+
+    padding:20px;
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media(max-width:700px){
+
+    #room{
+
+        height:450px;
+    }
+
+    #nooby{
+
+        transform:
+        translateX(-50%)
+        scale(.8);
+    }
+
+}

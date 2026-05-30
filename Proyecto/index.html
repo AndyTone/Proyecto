@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Nooby Deluxe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>NOOBY DELUXE</h1>
+
+<div id="topBar">
+
+<div class="topInfo">
+🪙 <span id="coinsText">0</span>
+</div>
+
+<div class="topInfo">
+⭐ <span id="levelText">1</span>
+</div>
+
+<div class="topInfo">
+XP <span id="xpText">0</span>
+</div>
+
+</div>
+
+</header>
+
+<section id="statsSection">
+
+<div class="stat">
+
+<label>🍔 Hambre</label>
+
+<div class="bar">
+<div id="hungerBar" class="fill"></div>
+</div>
+
+<span id="hungerText">100</span>
+
+</div>
+
+<div class="stat">
+
+<label>😄 Diversión</label>
+
+<div class="bar">
+<div id="funBar" class="fill"></div>
+</div>
+
+<span id="funText">100</span>
+
+</div>
+
+<div class="stat">
+
+<label>😴 Energía</label>
+
+<div class="bar">
+<div id="energyBar" class="fill"></div>
+</div>
+
+<span id="energyText">100</span>
+
+</div>
+
+<div class="stat">
+
+<label>❤️ Salud</label>
+
+<div class="bar">
+<div id="healthBar" class="fill"></div>
+</div>
+
+<span id="healthText">100</span>
+
+</div>
+
+<div class="stat">
+
+<label>🧼 Limpieza</label>
+
+<div class="bar">
+<div id="cleanBar" class="fill"></div>
+</div>
+
+<span id="cleanText">100</span>
+
+</div>
+
+</section>
+
+<section id="gameArea">
+
+<div id="room">
+
+<div id="roomBackground"></div>
+
+<div id="roomDecor"></div>
+
+<!-- NOOBY -->
+
+<div id="nooby">
+
+<div id="hatLayer"></div>
+
+<div id="leftArm"></div>
+
+<div id="rightArm"></div>
+
+<div id="body">
+
+<div id="face">
+
+<div class="eye leftEye"></div>
+
+<div class="eye rightEye"></div>
+
+<div id="mouth"></div>
+
+</div>
+
+<div id="suitLayer"></div>
+
+</div>
+
+<div id="leftLeg"></div>
+
+<div id="rightLeg"></div>
+
+</div>
+
+<!-- PANEL ACCION -->
+
+<div id="actionPanel">
+
+<div id="actionTitle">
+
+Acción
+
+</div>
+
+<div id="actionBar">
+
+<div id="actionFill"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="messageArea">
+
+<div id="messageText">
+
+Bienvenido a Nooby Deluxe
+
+</div>
+
+</section>
+
+<section id="roomSelector">
+
+<button onclick="changeRoom('living')">
+🛋 Sala
+</button>
+
+<button onclick="changeRoom('kitchen')">
+🍔 Cocina
+</button>
+
+<button onclick="changeRoom('bathroom')">
+🚿 Baño
+</button>
+
+<button onclick="changeRoom('bedroom')">
+🛏 Dormitorio
+</button>
+
+<button onclick="changeRoom('lab')">
+🧪 Laboratorio
+</button>
+
+<button onclick="changeRoom('games')">
+🎮 Juegos
+</button>
+
+<button onclick="changeRoom('shop')">
+👒 Tienda
+</button>
+
+</section>
+
+<section id="roomContent">
+
+</section>
+
+<section id="storagePanel">
+
+<h2>📦 Almacén</h2>
+
+<div id="storageItems">
+
+</div>
+
+</section>
+
+<section id="inventoryPanel">
+
+<h2>🎒 Equipamiento</h2>
+
+<div id="inventoryItems">
+
+</div>
+
+</section>
+
+<section id="miniGameContainer">
+
+<div id="miniGameHeader">
+
+<h2 id="miniGameTitle">
+
+Minijuego
+
+</h2>
+
+<button onclick="closeMiniGame()">
+
+Cerrar
+
+</button>
+
+</div>
+
+<div id="miniGameContent">
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
